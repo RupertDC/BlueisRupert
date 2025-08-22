@@ -1,0 +1,39 @@
+body {
+    background-image: url('bg.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 2500px;
+}
+
+h1 {
+    text-align: center;
+    background-color: #fa580c;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande';
+    border: rgb(233, 17, 17) dotted 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 15px;
+    padding-left: 15px;
+    width: 250px;
+    margin-bottom: 20px;
+}
+
+p {
+    text-align: justify;
+    font: italic;
+    background-color: hsl(186, 12%, 27%);
+    padding: 20px;
+    border-top: black dotted 3px;
+    border-bottom: black dashed 3px;
+    border-right: black solid 3px;
+    border-left: black double 3px;
+    width: 500px;
+    font-style: italic;
+}
+p span {
+    font: bold;
+    font-style: italic; /* Correct property for italicizing font */
+    color: rgb(255, 56, 71);
+    margin-left: 2px;
+    margin-right: 5px;
+}
